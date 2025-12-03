@@ -1,0 +1,74 @@
+.login-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: start;
+    
+    background-image: url('./Assests/image.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: contain;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+}
+
+.login{
+    border: 2px solid black;
+    height: 450px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 25px;
+    gap: 50px;
+    background-color: grey;
+    box-shadow: 50px 50px 50px;
+    border-radius: 5px;
+}
+
+.heading{
+    text-align: center;
+    font-size: 75px;
+}
+
+.data2 input{
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    display: flex;
+    gap: 55px;
+
+}
+.data2 label{
+    color: red;
+    font-weight: bolder;
+    display : flex;
+    
+}
+
+.logo-image{
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+    padding-top: -550%;
+    display: flex;
+    justify-content: center;
+    padding-left: 55%;
+}
+.button-container{
+    background-color: white;
+    padding-left: 25%;
+    width: 100px;
+}
+
+.button-login{
+    background-color: blue;
+    width: 200px;
+    border-radius: 5px;
+    padding-left: 25%;
+    padding-right: -25%;
+}
