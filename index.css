@@ -1,0 +1,542 @@
+.body{
+    margin: 0;
+    padding: 0;
+}
+.student{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(255, 255, 255);
+    font-size:100px;
+
+}
+
+.container{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    margin: 25px 25px 0px 25px;
+    display: flex;
+}
+
+.signup{
+    border: 2px solid black;
+    height: 400px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 25px;
+    gap: 25px;
+    background-color: silver;
+    box-shadow: 50px 50px 50px;
+    border-radius: 10px;
+}
+
+.signup-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.data{
+    display: flex;
+    flex-direction : column;
+    gap: 10px;
+    justify-content: center;;
+}
+
+.but{
+    display: flex;
+    display:center;
+    width: 100%;
+    color: azure;
+    justify-content: center;
+}
+
+.data input{
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    display: flex;
+
+}
+.data label{
+    color: chocolate;
+    font-weight: bolder;
+    display : flex;
+}
+
+.but{
+    display: center;
+    width: 100%;
+    justify-content: center;
+    color: azure;
+}
+
+.but button{
+    height: none;
+    color: black;
+}
+.outer{
+    height: 500px;
+    width: 500px;
+    background-color: red;
+    position : relative;
+    top : 50px;
+}
+.inner{
+    height: 100px;
+    width: 100px;
+    background-color:blue;
+    position : absolute;
+    bottom: 100;
+}
+.header-container{
+    display:flex;
+    align-items: center;
+    background-color: #333;
+    justify-content: space-around;
+    border-bottom-left-radius: 25px;    
+ border-bottom-right-radius: 25px;
+   
+}
+
+.head-items{
+
+    display: flex;
+    gap: 25px;
+    
+}
+
+.head-items li{
+    list-style: none;
+    font-size: 25px;
+}
+
+.head-items a{
+    text-decoration: none;
+    color: wheat;
+    letter-spacing: 0.3rem;
+    transition: 5s;
+}
+
+.head-items a:hover{
+    letter-spacing: 0;
+    color: white;
+}
+.logo-image{
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+}
+
+.head-container{
+    display: flex;
+    align-items: center;
+
+}
+.login-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    flex-direction: column;
+    text-align: start;
+
+    background-image: url('./Assests/image.png');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: contain;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+}
+.login{
+    border: 2px solid black;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 25px;
+    gap: 50px;
+    background-color: gold;
+    box-shadow: 50px 50px 50px;
+    border-radius: 5px;
+}
+.butt{
+    display: flex;
+    display:center;
+    width: 100%;
+    color: white;
+    justify-content: center;
+}
+
+.data2 input{
+    border: none;
+    border-radius: 5px;
+    height: 25px;
+    display: flex;
+
+}
+.data2 label{
+    color: red;
+    font-weight: bolder;
+    display : flex;
+}
+.heading{
+    text-align: center;
+    font-size: 75px;
+}
+
+.home-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: middle;
+    font-size: 25px;
+
+}
+
+.home{
+    font-size: 50px;
+    font-style: initial;
+    flex-direction: column;
+    background-color: pink;
+    transition: 2s ease;
+    padding-left: 0cqh;
+   
+}
+
+.home-items{
+    flex-direction: column;
+    display: flex;
+    gap: 25px;
+    background-image: url(./Assests/image2.jpg);
+    background-repeat: no-repeat;
+}
+
+.home-details{
+    font-size: 20px;
+    flex-direction: column;
+    font-style: unset;
+    display: center;
+}
+.about{
+    font-size: 50px;
+    font-style: initial;
+    background-color: white;
+}
+
+.about-items{
+    flex-direction: column;
+    display: flex;
+    gap: 55px;
+    font-size: medium;
+
+}
+
+.about-details{
+    font-size: 40px;
+    flex-direction: column;
+}
+.contacts{
+    font-size: 50px;
+    font-style: initial;
+}
+
+.contacts-items{
+    flex-direction: column;
+    display: flex;
+    gap: 25px;
+    
+}
+
+.contacts-details{
+    font-size: 40px;
+    flex-direction: column;
+}
+
+.container2 {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: pink;
+    padding: 80px;
+    row-gap: 50px;
+    column-gap: 10px;
+    text-align: bottom;
+
+}
+
+.container2 div {
+    background-color: #f1f1f1;
+    border: 1px solid black;
+    padding: 10px;
+    font-size: 30px;
+    text-align: bottom;
+}
+    
+
+
+.b1{
+    background-image: url('./Assests/image2.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    object-fit: contain;
+    background-attachment: fixed;
+    backdrop-filter: blur(10px);
+    
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+}
+.box:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(-1.1) rotate(180deg);
+
+}
+.r1{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r1:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.r2{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r2:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+
+.r3{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r3:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.r3{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+}
+.r3:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.r4{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r4:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.r5{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r5:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.r6{
+    height: 200px;
+    width: 200px;
+    background-image: url('./Assests/image.png');
+    background-color: #333;
+    background-repeat: no-repeat;
+    object-fit: contain;
+    background-position: center;
+    background-size: contain;
+    transition: 2s;
+    display: flex;
+    transition: transform 2s ease;
+    flex-direction: column;
+}
+.r6:hover{
+    background-image: url('./Assests/image.png');
+    transform: scale(1.1);
+
+}
+.vi-bg{
+    position: fixed;
+    top: 10;
+    left: 0;
+    bottom: -10;
+    height: 80vh;
+    width: 100vw;
+    object-fit: cover;
+
+    z-index: -1;
+}
+
+.r1 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.r2 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.r3 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.r4 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.r5 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.r6 button{
+    display: bottom;
+    flex-direction: column;
+    
+}
+.video-cont-content{
+    z-index: 100;
+    height: 100%;
+    width: 100%;
+    padding: 25%;
+}
+.footer{
+    background-color: #333;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer h1{
+    color: wheat;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.button-con{
+    border: none;
+    height: 50px;
+    width: 100px;
+    color: pink;
+    border-radius: 5px;
+    transition: 2s;
+}
+
+.button-con:hover{
+    letter-spacing: normal;
+}
+
+.foot-text{
+    color: wheat;
+    animation: none;
+}
+
+.foot-text:hover{
+    animation: rota linear infinite 1s;
+}
+
+@keyframes rota{
+    from{
+        transform: rotate(0deg);
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+}
